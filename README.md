@@ -74,3 +74,6 @@ and develop proper coding and documentation habits.
 **Programming II | Academic Year 2026-2027**
 
 **Developer: Rose Fernandez**
+
+## Week 1 Completion
+Week 1 Hands-On Activity Completed.
